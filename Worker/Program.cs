@@ -97,6 +97,11 @@ var byGrade = students.OrderBy(s => s.Split('-')[1]).ToArray();
 //Console.WriteLine(AlgorithmWorker.StrategyAndBuilder.Solution.CalculatePrice("bulk", 10m, 60, 0));      // 480 (20% off)
 //Console.WriteLine(AlgorithmWorker.StrategyAndBuilder.Solution.CalculatePrice("seasonal", 10m, 10, 15)); // 85
 
+string[] processors = { "trim", "removepunctuation", "compress" };
+string input = "   Hello,   world!!!   ";
+
+Console.WriteLine(AlgorithmWorker.ExtensibleProcessors.Solution.ProcessText(processors, input));
+
 Console.WriteLine("\nDone!");
 
 static void BinarySearch(int[] array, int target)
